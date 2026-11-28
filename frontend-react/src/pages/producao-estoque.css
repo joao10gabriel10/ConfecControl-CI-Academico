@@ -1,0 +1,21 @@
+@import './operacao.css';
+
+.producao-page { min-width: 0; }
+.producao-actions { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; }
+.producao-space { margin-top: 1.25rem; }
+.producao-filters { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; align-items: end; }
+.producao-filters > label, .producao-filters > div { display: grid; gap: .5rem; font-size: .9rem; font-weight: 600; min-width: 180px; }
+.producao-filters > label:first-child { flex: 1; }
+.producao-filters .p-inputtext, .producao-filters .p-dropdown { width: 100%; }
+.producao-form { display: grid; gap: .75rem; }
+.producao-form > p { line-height: 1.6; margin: .25rem 0; }
+.producao-form > label { font-weight: 600; font-size: .9rem; }
+.producao-form .p-dropdown, .producao-form > .p-inputtext { width: 100%; min-width: 0; }
+.producao-form .p-dropdown-label { white-space: normal; }
+.producao-form .producao-actions { justify-content: flex-end; margin-top: .75rem; }
+@media (max-width: 600px) {
+  .producao-filters { display: grid; grid-template-columns: minmax(0,1fr); }
+  .producao-filters > label, .producao-filters > div { min-width: 0; }
+  .producao-page .producao-actions { width: 100%; }
+  .producao-page .producao-actions > .p-button { flex: 1; }
+}

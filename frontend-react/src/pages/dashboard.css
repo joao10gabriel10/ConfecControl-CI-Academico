@@ -1,0 +1,6 @@
+﻿.dashboard-actions { display: flex; justify-content: flex-end; margin-bottom: 16px; }
+.dashboard-actions button { background: white; border: 1px solid #b8d0dd; color: #285269; border-radius: 6px; padding: 8px 12px; cursor: pointer; }
+.dashboard-list { list-style: none; padding: 0; margin: 0; }
+.dashboard-list li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e6ecf0; font-size: 13px; }
+.dashboard-list a { color: #285269; text-decoration: underline; }
+.dashboard-note { color: #687b8b; font-size: 11px; line-height: 1.6; }
